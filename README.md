@@ -9,9 +9,11 @@ Lazy-load GPG-encrypted authinfo files.
 vim.pack.add({ { src = "https://github.com/zhafacai/authinfo.nvim" } })
 ```
 
-## Setup (optional)
+## Setup
 
 ```lua
+-- setup
+require("authinfo").setup()
 -- optional: custom path
 require("authinfo").setup({ path = "/path/to/authinfo.gpg" })
 ```
@@ -25,4 +27,3 @@ local secret = AUTHINFO["api.opencode.ai"]["password"]
 -- machine foo login bar password baz 
 -- -> AUTHINFO["foo"] = { login = "bar", password = "baz" }
 ```
-

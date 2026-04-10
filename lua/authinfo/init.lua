@@ -52,3 +52,5 @@ _G.AUTHINFO = setmetatable({}, {
 		return M._cache[key]
 	end,
 })
+
+return M
