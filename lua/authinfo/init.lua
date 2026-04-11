@@ -7,7 +7,7 @@ end
 local function decrypt_authinfo()
 	local gpg_file = M._path
 	if vim.fn.filereadable(gpg_file) == 0 then
-		vim.notify("[authinfo] .authinfo.gpg not found in home directory", vim.log.levels.ERROR)
+		vim.notify((("[authinfo] .authinfo.gpg not found in %s"):format(gpg_file)), vim.log.levels.ERROR)
 		return {}
 	end
 
